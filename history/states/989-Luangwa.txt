@@ -1,0 +1,13 @@
+state={
+	id=989
+	name="STATE_989"
+	history = {
+        owner = CHI
+    }
+	provinces={
+		1846 10930 13209 13368 13377 13398 
+	}
+	manpower=0
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}
