@@ -2,7 +2,7 @@ state={
 	id=983
 	name="STATE_983"
 	history = {
-        owner = CHI
+        owner = BRK
     }
 	provinces={
 		697 10538 13367 13379 13383 13390 13395 13397 
