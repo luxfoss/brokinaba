@@ -1,15 +1,25 @@
 state={
 	id=981
 	name="STATE_981"
-	resources={
-		chromium=16.000
-		tungsten=4.000
-	}
+	state_category = megalopolis
+	history = {
+        owner = BRK
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 3
+            arms_factory = 4
+           }
+
+    }
 	provinces={
-		7872 
+		13411 13414 13415 13416 13417 
 	}
-	manpower=690043
+	resources = {
+        oil = 10
+        tungsten = 50
+		steel = 20
+    }
 	buildings_max_level_factor=1.000
-	state_category=rural
 	local_supplies=0.000
+	manpower = 8000000
 }
