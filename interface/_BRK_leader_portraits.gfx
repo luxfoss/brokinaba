@@ -1,0 +1,6 @@
+SpriteTypes = {
+	SpriteType{
+	name = "GFX_portrait_BRK_george_andrew"
+	texturefile = "gfx/leaders/BRK/Portrait_Europe_Generic_2.dds"
+	}
+}

@@ -1,0 +1,7 @@
+- Finalize Geospald done
+- Fix some of the borders done
+- Do provinces for Geospald [COMPLETE]
+- Update the mod to the lastest version.
+- fix the height maps done
+- added unitss done
+- Finish it and ship it.

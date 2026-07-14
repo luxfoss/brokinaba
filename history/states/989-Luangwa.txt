@@ -7,7 +7,14 @@ state={
 	provinces={
 		1846 10930 13209 13368 13377 13398 
 	}
-	manpower=0
+		state_category = town
+resources = {
+        oil = 10
+        tungsten = 10
+		steel = 5
+    }
+	
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
+	manpower = 2100000
 }

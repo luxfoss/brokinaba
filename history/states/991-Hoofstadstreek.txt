@@ -5,9 +5,16 @@ state={
         owner = BRK
     }
 	provinces={
-		191 13173 13376 13387 13388 13396 13400 13401 13405 13406 13407 13409 13411 
+		191  13376 13387 13388 13396 13400  13406 13407 13409  
 	}
-	manpower=0
+	state_category = town
+resources = {
+        oil = 10
+        tungsten = 10
+		steel = 5
+    }
+	
 	buildings_max_level_factor=1.000
 	local_supplies=0.000
+		manpower = 2340000
 }

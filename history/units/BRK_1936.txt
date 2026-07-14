@@ -1,0 +1,109 @@
+
+division_template = {
+    name = "Brokinabian Infantry division"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        artillery_brigade = { x = 1 y = 0 }
+        artillery_brigade = { x = 1 y = 1 }
+    }
+    support = {
+        artillery = { x = 0 y = 0 }
+        field_hospital = { x = 0 y = 1 }
+    }
+}
+
+division_template = {
+    name = "Brokinabian Artillery Division"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        artillery_brigade = { x = 1 y = 0 }
+        artillery_brigade = { x = 1 y = 1 }
+    }
+    support = {
+        artillery = { x = 0 y = 0 }
+    }
+}
+
+division_template = {
+    name = "Brokinabian Armored Division"
+    regiments = {
+light_armor = { x = 0 y = 0 }
+light_armor = { x = 0 y = 1 }
+medium_armor = { x = 1 y = 0 }
+    }
+    support = {
+        artillery = { x = 0 y = 0 }
+    }
+}
+
+units = { 
+    #infantry
+    division= {
+        name = "1st Brokinabian Infantry Division"
+        location = 13404  
+        division_template = "Brokinabian Infantry division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+        division= {
+        name = "2nd Brokinabian Infantry Division"
+        location = 13398  
+        division_template = "Brokinabian Infantry division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    division =  {
+        name = "3rd Brokinabian Infantry Division"
+        location = 1846  
+        division_template = "Brokinabian Infantry division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    #artillery
+    division= {
+        name = "1st Brokinabian Artillery Division"
+        location =  10538  
+        division_template = "Brokinabian Artillery Division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+        division= {
+        name = "2nd Brokinabian Artillery Division"
+        location = 13390  
+        division_template = "Brokinabian Artillery Division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    division =  {
+        name = "3rd Brokinabian Artillery Division"
+        location = 13379  
+        division_template = "Brokinabian Artillery Division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    #armored
+    division = {
+        name = "1st Brokinabian Armored Division"
+        location =  13368  
+        division_template = "Brokinabian Armored Division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    division = {
+        name = "2nd Brokinabian Armored Division"
+        location = 13377  
+        division_template = "Brokinabian Armored Division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    division = {
+        name = "3rd Brokinabian Armored Division"
+        location = 13383  
+        division_template = "Brokinabian Armored Division"
+        start_experience_factor = 0.2
+        start_equipment_factor = 0.3
+    }
+    
+}

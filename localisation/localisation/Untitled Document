@@ -1,8 +1,0 @@
-
-l_english:
- SCO: "Scotland"                               #Non-ideology name, primarily used for collaboration governments and as a fallback if an ideology group-specific one doesn't exist.
- SCO_DEF: "Scotland"
- SCO_ADJ: "Scottish"
- SCO_democratic: "Republic of Scotland"
- SCO_democratic_DEF: "the Republic of Scotland"
- SCO_democratic_ADJ: "Scottish"

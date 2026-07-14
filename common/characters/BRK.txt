@@ -1,0 +1,14 @@
+characters = {
+    BRK_george_andrew = {
+        name = BRK_george_andrew
+        portraits = {
+            civilian = {
+                large = "GFX_portrait_BRK_george_andrew"
+            }
+        }
+        country_leader = {
+            ideology = populism
+        }
+    }
+    
+}

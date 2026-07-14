@@ -1,4 +1,4 @@
-capital =  990
+capital =  992
 
 oob = "BRK_1936" # Cambiado de SCO a BRK [2]
 
@@ -7,7 +7,7 @@ set_stability = 0.7
 set_war_support = 0.5
 
 # Reclutamiento antes de la política [3, 4]
-recruit_character = BRK_ronald_mcdonald 
+recruit_character = BRK_george_andrew # Antes de set_politics --- IGNORAR ---
 
 add_ideas = {
     henschel
