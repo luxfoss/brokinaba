@@ -1,4 +1,4 @@
-capital =  992
+capital =  1005
 
 oob = "BRK_1936" # Cambiado de SCO a BRK [2]
 

@@ -42,21 +42,21 @@ units = {
     #infantry
     division= {
         name = "1st Brokinabian Infantry Division"
-        location = 13404  
+        location = 191  
         division_template = "Brokinabian Infantry division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
     }
         division= {
         name = "2nd Brokinabian Infantry Division"
-        location = 13398  
+        location = 13424  
         division_template = "Brokinabian Infantry division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
     }
     division =  {
         name = "3rd Brokinabian Infantry Division"
-        location = 1846  
+        location = 13435
         division_template = "Brokinabian Infantry division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
@@ -64,21 +64,21 @@ units = {
     #artillery
     division= {
         name = "1st Brokinabian Artillery Division"
-        location =  10538  
+        location = 13436
         division_template = "Brokinabian Artillery Division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
     }
         division= {
         name = "2nd Brokinabian Artillery Division"
-        location = 13390  
+        location = 13444
         division_template = "Brokinabian Artillery Division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
     }
     division =  {
         name = "3rd Brokinabian Artillery Division"
-        location = 13379  
+        location = 13448
         division_template = "Brokinabian Artillery Division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
@@ -86,21 +86,21 @@ units = {
     #armored
     division = {
         name = "1st Brokinabian Armored Division"
-        location =  13368  
+        location = 13454
         division_template = "Brokinabian Armored Division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
     }
     division = {
         name = "2nd Brokinabian Armored Division"
-        location = 13377  
+        location = 13455
         division_template = "Brokinabian Armored Division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
     }
     division = {
         name = "3rd Brokinabian Armored Division"
-        location = 13383  
+        location = 13457
         division_template = "Brokinabian Armored Division"
         start_experience_factor = 0.2
         start_equipment_factor = 0.3
