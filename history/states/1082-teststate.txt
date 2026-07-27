@@ -5,7 +5,7 @@ state={
         owner = BRK
     }
 	provinces={
-		12677 13366 13369 13370 13381 13386 13389 
+		12677 13414 13417 13418 13429 13434 13437 
 	}
 		state_category = town
 resources = {

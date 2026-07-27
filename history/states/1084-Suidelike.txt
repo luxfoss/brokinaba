@@ -1,11 +1,11 @@
 state={
-	id=984
-	name="STATE_984"
+	id=1084
+	name="STATE_1084"
 	history = {
         owner = BRK
     }
 	provinces={
-		5199  7872 13373 13382 13403 13408 
+		5199  7872 13421 13430 13451 13456 
 	}
 		state_category = town
 resources = {
