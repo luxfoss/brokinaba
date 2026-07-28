@@ -1,4 +1,4 @@
-capital =  1005
+capital =  981
 
 oob = "BRK_1936" # Cambiado de SCO a BRK [2]
 
@@ -51,7 +51,7 @@ if = {
         }
         obsolete = yes
     }
-    set_naval_oob = "BRK_1936_naval_mtg" # Cambiado de SCO a BRK [2, 6]
+    set_naval_oob = "SCO_1936_naval_mtg" # Cambiado de SCO a BRK [2, 6]
 }
 
 if = {
@@ -71,12 +71,12 @@ if = {
         }
         obsolete = yes
     }
-    set_naval_oob = "BRK_1936_naval_legacy"
+    set_naval_oob = "SCO_1936_naval_legacy"
 }
 
 if = {
     limit = { has_dlc = "By Blood Alone" }
-    set_air_oob = "BRK_1936_air_bba"
+    set_air_oob = "SCO_1936_air_bba"
     set_technology = {
         aa_lmg = 1
         engines_1 = 1
@@ -93,7 +93,7 @@ if = {
 
 if = {
     limit = { NOT = { has_dlc = "By Blood Alone" } }
-    set_air_oob = "BRK_1936_air_legacy"
+    set_air_oob = "SCO_1936_air_legacy"
     set_technology = {
         early_fighter = 1
         cv_early_fighter = 1
