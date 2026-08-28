@@ -1,0 +1,18 @@
+state={
+	id=891
+	name="STATE_891"
+
+	history = {
+        owner = POR
+    }
+	resources={
+		rubber=1
+	}
+	provinces={
+		2126 13372 
+	}
+	manpower=640000
+	buildings_max_level_factor=1
+	state_category=pastoral
+	local_supplies=0
+}

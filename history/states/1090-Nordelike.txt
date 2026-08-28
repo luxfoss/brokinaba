@@ -1,20 +1,19 @@
 state={
 	id=1090
 	name="STATE_1090"
-	history = {
-        owner = BRK
-    }
-	provinces={
-		10594 13173 13439 13440 13449 13450 13453 13461 
+	history {
+		owner = BRK
 	}
-		state_category = town
-resources = {
-        oil = 10
-        tungsten = 10
-		steel = 5
-    }
-	
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
-		manpower = 4600000
+	resources={
+		oil=10
+		tungsten=10
+		steel=5
+	}
+	provinces={
+		1817 4515 10594 12907 13173 13439 13440 13449 13450 13453 13461 
+	}
+	manpower=4600000
+	buildings_max_level_factor=1
+	state_category=town
+	local_supplies=0
 }
