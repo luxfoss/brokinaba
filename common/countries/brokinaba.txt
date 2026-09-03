@@ -3,4 +3,4 @@
 graphical_culture = commonwealth_gfx
 graphical_culture_2d = commonwealth_gfx_2d 
 
-color = rgb { 153 204 0 }
+color = rgb {27 67 50}
