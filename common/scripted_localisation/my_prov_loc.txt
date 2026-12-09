@@ -1,0 +1,34 @@
+defined_text = {
+	name = GetMyProvTitle
+	text = {
+		localization_key = MY_PROV_TITLE_DEFAULT
+	}
+}
+
+defined_text = {
+	name = GetMyProvModifiers
+	text = {
+		trigger = {
+			has_state_flag = my_fortress_flag
+		}
+		localization_key = MY_PROV_MOD_FORTRESS
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = MY_PROV_MOD_NONE
+	}
+}
+
+defined_text = {
+	name = GetMyProvDescription
+	text = {
+		trigger = {
+			state = 64 # Brandenburg / Berlin
+		}
+		localization_key = MY_PROV_DESC_64
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = MY_PROV_DESC_DEFAULT
+	}
+}

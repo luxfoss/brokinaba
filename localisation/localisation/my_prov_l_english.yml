@@ -1,0 +1,7 @@
+﻿l_english:
+ MY_PROV_TITLE_DEFAULT:0 "[This.GetName]"
+ MY_PROV_HOVER_TOOLTIP:0 "§Y[This.GetName]§!\n\n§HModifiers:§!\n[This.GetMyProvModifiers]\n\n§g[This.GetMyProvDescription]§!"
+ MY_PROV_MOD_FORTRESS:0 "Defence Bonus: §G+15%§!\nLocal Supply: §G+10%§!"
+ MY_PROV_MOD_NONE:0 "§gNo special modifiers§!"
+ MY_PROV_DESC_64:0 "The capital region and administrative heart of the nation."
+ MY_PROV_DESC_DEFAULT:0 "A standard province of the realm."

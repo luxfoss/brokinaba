@@ -1,0 +1,22 @@
+guiTypes = {
+	containerWindowType = {
+		name = "my_prov_info_container"
+		position = { x = 0 y = 0 }
+		size = { width = 500 height = 500 }
+
+		instantTextBoxType = {
+			name = "my_prov_name_textbox"
+			position = { x = 20 y = 380 } # Adjust X/Y to fit where you want it in the State View
+			font = "hoi_18mbs"
+			text = "[This.GetMyProvTitle]"
+			maxWidth = 220
+			maxHeight = 24
+			fixedsize = yes
+			format = left
+			alwaystransparent = no # MUST be 'no' or hover tooltips will not appear
+			pdx_tooltip = "MY_PROV_HOVER_TOOLTIP"
+			# Optional: split the lore/description into a delayed tooltip instead:
+			# pdx_tooltip_delayed = "MY_PROV_HOVER_DELAYED"
+		}
+	}
+}
