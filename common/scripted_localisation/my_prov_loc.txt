@@ -23,9 +23,9 @@ defined_text = {
 	name = GetMyProvDescription
 	text = {
 		trigger = {
-			state = 64 # Brandenburg / Berlin
+			state = 981 #  Brokinaba
 		}
-		localization_key = MY_PROV_DESC_64
+		localization_key = MY_PROV_DESC_981
 	}
 	text = {
 		trigger = { always = yes }

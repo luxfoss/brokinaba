@@ -1,0 +1,9 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			981 = {
+				set_state_flag = my_fortress_flag
+			}
+		}
+	}
+}
