@@ -2,13 +2,13 @@ state={
 	id=770
 	name="STATE_770"
 	provinces={
-		2255 12908 
+		12908 
 	}
 	history={
 		owner = ENG
 		add_core_of = MLW
 		victory_points = {
-			2255 1 
+			 12908 1 
 		}
 		buildings = {
 			infrastructure = 2
