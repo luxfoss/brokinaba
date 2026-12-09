@@ -4,6 +4,7 @@ state={
 	state_category = megalopolis
 	history = {
         owner = BRK
+		victory_points = { 13463 10 }
 		buildings = {
             infrastructure = 3
             industrial_complex = 3
