@@ -1076,6 +1076,6 @@ KUB = {
 	color_ui = rgb { 61 61 92 }
 }
 BRK = {
-	color = rgb { 27 67 50}
+	color = rgb { 3 96 22}
 	color_ui = rgb { 22 245 41}
 }
