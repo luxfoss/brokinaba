@@ -1,0 +1,20 @@
+scripted_gui = {
+	state_modifier_info_sgui = {
+		context_type = selected_state_context
+		parent_window_token = selected_state_view
+		window_name = "state_modifier_info_container"
+
+		visible = {
+			OR = {
+                has_state_flag = has_custom_modifier_flag
+                has_dynamic_modifier = { modifier = my_custom_state_modifier }
+                # Or list specific state IDs:
+                state = 981
+            }
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}

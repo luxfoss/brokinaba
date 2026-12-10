@@ -1,0 +1,7 @@
+﻿l_english:
+ STATE_MODIFIER_INFO_TT:0 "§YState Modifiers§!\n[This.GetStateModifierEffects]\n\n§g[This.GetStateModifierDesc]§!"
+ STATE_MOD_FORTRESS_TT:0 "Defence Bonus: §G+15%§!\nLocal Supply: §G+10%§!"
+ STATE_MOD_CUSTOM_TT:0 "Custom State Bonus: §G+10%§!"
+ STATE_MOD_NONE_TT:0 "§gNone§!"
+ STATE_MOD_FORTRESS_DESC:0 "Heavily fortified border sector."
+ STATE_MOD_DEFAULT_DESC:0 "Special regional conditions apply here."

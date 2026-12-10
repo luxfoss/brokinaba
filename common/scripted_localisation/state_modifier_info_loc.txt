@@ -1,0 +1,27 @@
+defined_text = {
+	name = GetStateModifierEffects
+	text = {
+		trigger = { has_state_flag = my_fortress_flag }
+		localization_key = STATE_MOD_FORTRESS_TT
+	}
+	text = {
+		trigger = { has_dynamic_modifier = { modifier = my_custom_state_modifier } }
+		localization_key = STATE_MOD_CUSTOM_TT
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = STATE_MOD_NONE_TT
+	}
+}
+
+defined_text = {
+	name = GetStateModifierDesc
+	text = {
+		trigger = { has_state_flag = my_fortress_flag }
+		localization_key = STATE_MOD_FORTRESS_DESC
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = STATE_MOD_DEFAULT_DESC
+	}
+}

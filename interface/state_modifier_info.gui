@@ -1,0 +1,15 @@
+guiTypes = {
+	containerWindowType = {
+		name = "state_modifier_info_container"
+		position = { x = 0 y = 0 }
+		size = { width = 500 height = 500 }
+
+		iconType = {
+			name = "state_modifier_info_icon"
+			spriteType = "GFX_state_modifier_info_icon"
+			position = { x = 14 y = 10 } # Top-left corner above "State Owner" (tweak as needed)
+			alwaystransparent = no # Must be 'no' so hovering shows the tooltip
+			pdx_tooltip = "STATE_MODIFIER_INFO_TT"
+		}
+	}
+}

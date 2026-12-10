@@ -5,8 +5,11 @@ scripted_gui = {
 		window_name = "my_prov_info_container"
 
 		visible = {
-			always = yes
-		}
+	OR = {
+		state = 981  # Brandenburg
+		state = 1088  # Île-de-France
+	}
+}
 
 		ai_enabled = {
 			always = no
