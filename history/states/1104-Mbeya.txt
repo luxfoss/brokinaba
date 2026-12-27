@@ -1,0 +1,21 @@
+state={
+	id=1104
+	name="STATE_1104"
+	manpower=740000
+	state_category=pastoral
+	history={
+		owner = ENG
+		add_core_of = TZN
+		victory_points = {
+			10988 1 # Mbeya
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces={
+		2176 13589 13590 5180 13587 13588 10988 13577 13578 13579
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

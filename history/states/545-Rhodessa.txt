@@ -2,7 +2,7 @@ state={
 	id=545
 	name="STATE_545"
 	provinces={
-		1874 2151 2216 4851 7842 10929 
+		10929 13553 13554 2216 13559 13560 7842 13555 13556
 	}
 
 	history={
@@ -16,7 +16,7 @@ state={
 		}
 		add_core_of = ZIM
 	}
-	manpower=1171336
+	manpower=690000
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=3.000

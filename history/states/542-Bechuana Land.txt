@@ -1,0 +1,30 @@
+
+state={
+	id=542
+	name="STATE_542"
+	manpower=98000
+	
+	state_category = wasteland
+	
+	resources={
+		chromium=90 # was: 168
+	}
+
+	history={
+		owner = ENG
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = BOT
+		victory_points = {
+			8214 1
+		}
+
+	}
+
+	provinces={
+		8214 13545 13546 10525 13543 13544
+	}
+
+	local_supplies=2.0 
+}

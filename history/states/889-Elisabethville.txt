@@ -31,9 +31,9 @@ state={
 
 	}
 	provinces={
-		1516 1817 1968 4515 12795 12907 
+		1516 4515 13466 13467 13468
 	}
-	manpower=708190
+	manpower=310000
 	buildings_max_level_factor=1.000
 	state_category=pastoral
 	local_supplies=0.000

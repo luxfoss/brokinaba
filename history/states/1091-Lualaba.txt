@@ -1,0 +1,35 @@
+state={
+	id=1091
+	name="STATE_1091"
+	manpower=210000
+	state_category=pastoral
+	resources={
+		tungsten=2
+		coal=2
+	}
+	history={
+		owner = BEL
+		IF = {
+			limit = {
+				has_dlc = "Gotterdammerung"
+			}
+			transfer_state_to = COG
+			add_dynamic_modifier = {
+				modifier = COG_state_loyal_to_free_congo_modifier
+			}
+		}
+		add_core_of = COG
+		add_core_of = KAT
+		victory_points = {
+			12795 1 # Kolwezi
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		1968 13470 12795 13471 13472
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

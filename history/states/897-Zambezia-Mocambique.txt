@@ -1,0 +1,27 @@
+state={
+	id=897
+	name="STATE_897"
+	manpower=920000
+	state_category = pastoral 
+
+	history={
+		owner = POR
+		buildings = {
+			infrastructure = 2
+			2123 = {
+				naval_base = 1
+
+			}
+
+		}
+
+		add_core_of = MZB
+
+	}
+	provinces={
+		2123 13574 5164 13571 2217 13568 13569 2202 13572
+	}
+
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

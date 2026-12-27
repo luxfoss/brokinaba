@@ -1,0 +1,21 @@
+state={
+	id=1094
+	name="STATE_1094"
+	manpower=450000
+	state_category=pastoral
+	history={
+		owner = POR
+		add_core_of = ANG
+		victory_points = {
+			7548 1 # Saurimo
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		7548 13491 13492 13493 13371 13494 13495 13496 13497
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

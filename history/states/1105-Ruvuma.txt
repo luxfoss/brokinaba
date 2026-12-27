@@ -1,0 +1,21 @@
+state={
+	id=1105
+	name="STATE_1105"
+	manpower=709000
+	state_category=pastoral
+	history={
+		owner = ENG
+		add_core_of = TZN
+		victory_points = {
+			12967 1 # Songea
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces={
+		10845 13591 13592 12967 13580 13581 13582 8201 13585 13586
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

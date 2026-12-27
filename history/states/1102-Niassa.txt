@@ -1,0 +1,21 @@
+state={
+	id=1102
+	name="STATE_1102"
+	manpower=410000
+	state_category=pastoral
+	history={
+		owner = POR
+		add_core_of = MZB
+		victory_points = {
+			10972 1 # Vila Cabral
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		10972 13565 13566 13567 2159 13570
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,24 @@
+state={
+	id=1093
+	name="STATE_1093"
+	manpower=250000
+	state_category=pastoral
+	resources={
+		rubber=1
+	}
+	history={
+		owner = POR
+		add_core_of = ANG
+		victory_points = {
+			4735 1 # Menongue
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		4735 13483 13484 13485 13486 13487 13488 13372 13489 13490
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

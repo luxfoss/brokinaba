@@ -1,0 +1,24 @@
+state={
+	id=1098
+	name="STATE_1098"
+	manpower=54000
+	state_category=pastoral
+	resources={
+		chromium=20
+	}
+	history={
+		owner = ENG
+		add_core_of = BOT
+		victory_points = {
+			12963 1 # Francistown
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		12963 13528 13529 13530 13531 13532 13533 13534 13535
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

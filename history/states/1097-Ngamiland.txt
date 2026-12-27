@@ -1,0 +1,21 @@
+state={
+	id=1097
+	name="STATE_1097"
+	manpower=48000
+	state_category=wasteland
+	history={
+		owner = ENG
+		add_core_of = BOT
+		victory_points = {
+			1580 1 # Maun
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		1580 13520 13521 13522 13523 13524 13525 13526 13527
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

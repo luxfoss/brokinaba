@@ -1,0 +1,13 @@
+BRK_SS_HISTORICAL = {
+	name = NAME_THEME_HISTORICAL_SUBMARINES
+	for_countries = { BRK }
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	prefix = "BNS "
+	fallback_name = "Submarine %d"
+	unique = {
+		"Zambezi"
+		"Luangwa"
+		"Kafue"
+	}
+}
