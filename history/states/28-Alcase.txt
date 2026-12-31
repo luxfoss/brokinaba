@@ -8,6 +8,10 @@ state={
 	provinces={
 		549 678 1346 3629 6529 9503 9559 11502 
 	}
+	history ={
+		owner = FRA
+		add_core_of = FRA
+	}
 	manpower=1915600
 	buildings_max_level_factor=1
 	state_category=city

@@ -8,6 +8,11 @@ state={
 			2115 = {
 				naval_base = 1
 			}
+			10968 = {
+				naval_base = 1
+				coastal_bunker = 2
+				bunker = 2
+			}
 		}
 		victory_points = {
 			2115 1 
