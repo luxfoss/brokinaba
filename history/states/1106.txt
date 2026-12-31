@@ -1,0 +1,19 @@
+state = {
+    id = 1106
+    name="STATE_1106"
+    manpower = 0
+    state_category = wasteland
+
+    history = {
+        owner = PRC
+        victory_points = {
+			2076 1
+		}
+    }
+
+    provinces = {
+        1129 1898 2076 3989 5002 5157 7106 10021 12708
+    }
+
+    local_supplies = 0
+}
