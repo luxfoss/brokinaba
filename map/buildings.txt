@@ -67781,3 +67781,6 @@
 1105;special_project_facility_spawn;3375.00;11.10;523.00;3.75;0
 1105;special_project_facility_spawn;3382.00;10.65;513.00;4.39;0
 1105;special_project_facility_spawn;3384.00;11.00;492.00;4.90;0
+1088;supply_node;3245.00;13.20;433.00;4.45;0
+1088;bunker;3247.00;13.23;435.00;1.20;0
+1088;special_project_facility_spawn;3241.00;13.20;440.00;4.64;0
