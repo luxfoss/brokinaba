@@ -11,7 +11,7 @@ state = {
 
 	history = {
 
-		owner = AST
+		owner = NZL
 		add_core_of = AST
 
 		victory_points = {

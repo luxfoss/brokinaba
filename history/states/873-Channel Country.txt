@@ -1,0 +1,18 @@
+state={
+	id=873
+	name="STATE_873"
+	provinces={
+		2114 2116 2163 2221 5198 7533 8234 8249 10941 10977 10991 11006 11019 12934 12949 12968
+	}
+	history = {
+		buildings = {
+			infrastructure = 1
+		}
+		owner = AST
+		add_core_of = AST
+	}
+	state_category = pastoral
+	manpower=60000 #PreTAOG 10000
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}
